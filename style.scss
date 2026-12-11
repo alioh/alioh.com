@@ -340,14 +340,24 @@ nav {
 }
 
 footer {
-  padding: 20px 0;
+  padding: 28px 0 24px;
   text-align: center;
+
+  // reset the header's `nav` rules (float, margin-top) that would otherwise leak in
+  nav {
+    float: none;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px 22px;
+  }
 
   a {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    margin: 0 10px;
+    gap: 7px;
     padding: 4px 0;
     color: $gray;
 
@@ -357,8 +367,10 @@ footer {
   }
 
   .footer-links {
-    margin-bottom: 6px;
-    font-size: 16px;
+    margin-bottom: 14px;
+    font-size: 17px;
+
+    a { color: var(--fg); }
   }
 
   .footer-social {
@@ -366,7 +378,9 @@ footer {
   }
 
   .footer-copy {
-    margin: 10px 0 0;
+    margin: 18px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid $lightGray;
     font-size: 13px;
     color: $gray;
   }
