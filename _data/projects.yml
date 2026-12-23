@@ -1,5 +1,5 @@
 # Shown on the homepage (summary) and on /projects/ (about).
-# Add a project here and it appears in both places.
+# /projects/ lists all of them; the homepage shows only the first 4, in this order.
 #
 # logo:      path to an image, shown faded behind the card
 # mark_text: used instead of a logo when the project has no logo file yet
@@ -35,3 +35,10 @@
   cta: زيارة الموقع
   summary: "أداة للتحقق والتخطيط لإدارة الحشود في الفعاليات: حاسبة السعة الآمنة، تقييم المخاطر، وخطة الإخلاء والطوارئ"
   about: "دليل مجاني لمدير الحشود في أي فعالية (رياضية، حفلات، مهرجانات، معارض). فيه قائمة تحقق، وحاسبة للسعة الآمنة، ومصفوفة RACI، وتقييم للمخاطر، وخطة للإخلاء والطوارئ، ودروس من كوارث الحشود. بالعربية والإنجليزية."
+
+- name: 15 دقيقة في البيت
+  url: https://alioh.github.io/fifteen-at-home/
+  logo: /images/projects/fifteen-at-home.svg
+  cta: زيارة الموقع
+  summary: "تمارين منزلية مدتها 15 دقيقة لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات."
+  about: "موقع مجاني للتمرين في البيت لمدة 15 دقيقة تقريباً في اليوم. تختار هدفك (إنقاص الوزن أو بناء العضلات) والأدوات المتوفرة عندك (دمبل أو بدون أدوات) ويرتب لك جدول الأسبوع. فيه رسوم متحركة تشرح كل تمرين، ومؤقت، ومتابعة للتقدّم. بدون تسجيل، وبياناتك تبقى في متصفحك. بالعربية والإنجليزية."

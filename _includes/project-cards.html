@@ -1,10 +1,12 @@
 {% comment %}
-  Renders every entry of _data/projects.yml as a card.
-  Params: detailed (true = use the longer "about" text), heading (h2/h3, default h3)
+  Renders the entries of _data/projects.yml as cards, in file order.
+  Params: detailed (true = use the longer "about" text), heading (h2/h3, default h3),
+          limit (show only the first N projects, default all)
 {% endcomment %}
 {% assign tag = include.heading | default: "h3" %}
+{% assign max = include.limit | default: site.data.projects.size %}
 <div class="posts card-list">
-  {% for p in site.data.projects %}
+  {% for p in site.data.projects limit: max %}
     <a class="post" href="{{ p.url }}" target="_blank" rel="noopener noreferrer">
       {% if p.logo %}
         <img class="project-mark{% if p.logo_invert_in_light %} project-mark--invert-light{% endif %}" src="{{ p.logo | prepend: site.baseurl }}" alt="" aria-hidden="true" loading="lazy">
